@@ -1,0 +1,34 @@
+# .gitignore
+# পাইথন
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# কুকি ফাইল (এটা কখনো পুশ করবে না!)
+cookies/
+!cookies/.gitkeep
+
+# ডাটা ফাইল
+data/
+*.pkl
+*.pickle
+
+# লগ ফাইল
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# অন্যান্য
+.DS_Store
+*.db
+*.sqlite3
